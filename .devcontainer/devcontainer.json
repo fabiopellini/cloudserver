@@ -2,7 +2,8 @@
   "name": "Cloud PC",
   "image": "https://microsoft.com",
   "features": {
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}, 
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
   "forwardPorts": [6080],
   "hostRequirements": { "cpus": 4 }
